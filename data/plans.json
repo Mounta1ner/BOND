@@ -1,0 +1,86 @@
+{
+  "templates": [
+    [
+      "Büro-Fit",
+      "0,2,4",
+      "Nackendehnung,2,30,0;Brustdehnung im Türrahmen,2,30,0;Hüftbeuger-Dehnung,2,30,0;Katze-Kuh,2,30,0;Hüftbrücke,2,12,0;Vierfüßler diagonal,2,8,0;Rückenheben,2,10,0;Unterarmstütz,2,20,0",
+      "Ca. 15 Minuten, Fokus auf Nacken, Schultern, Hüfte und Rücken gegen Verspannungen durch langes Sitzen."
+    ],
+    [
+      "Oberkörper",
+      "1,4",
+      "Liegestütz,3,8,0;Vorgebeugtes Rudern,3,10,3;Schulterdrücken,3,10,2;Seitheben,2,12,1;Bizeps-Curl,2,12,2;Dips am Stuhl,2,8,0;Unterarmstütz,3,20,0;Brustdehnung im Türrahmen,2,30,0;Nackendehnung,2,30,0",
+      "Ca. 30 Minuten, Brust, Rücken, Schultern und Arme mit leichten Kurzhanteln. Liegestütz bei Bedarf an der Wand oder auf den Knien."
+    ],
+    [
+      "Ganzkörper ausgewogen",
+      "0,2,5",
+      "Hampelmann,2,20,0;Kniebeuge,3,10,0;Hüftbrücke,3,12,0;Liegestütz,2,8,0;Vorgebeugtes Rudern,2,10,3;Unterarmstütz,3,20,0;Vierfüßler diagonal,2,8,0;Einbeinstand,2,20,0;Oberschenkel-Rückseite dehnen,2,30,0;Hüftbeuger-Dehnung,2,30,0;Brustdehnung im Türrahmen,2,30,0;Kindhaltung,2,30,0",
+      "Ca. 40 Minuten, Kraft für Beine, Rücken und Rumpf, dazu Aufwärmen, Gleichgewicht und Dehnung."
+    ],
+    [
+      "Hold & Stabilität",
+      "0,2,4",
+      "World's Greatest Stretch,2,30,0;Wandsitzen,3,35,0;Split Squat Hold,2,25,0;Hamstring Walkout,2,8,0;Push-Up Hold,3,20,0;Rückenheben,3,12,0;Hollow Body Hold,3,20,0;Seitstütz,2,25,0;Zehenstand halten,2,30,0;Katze-Kuh,2,30,0",
+      "Ca. 25–30 Minuten, Fokus auf isometrische Halteübungen (Rumpf-, Gelenk- & Sehnenkraft), sinnvoll ergänzt durch dynamische Gegenspieler und Mobilisation – ohne Geräte."
+    ],
+    [
+      "Dehnen nach dem Laufen",
+      "0,1,2,3,4,5,6",
+      "Wadendehnung,1,35,0;Oberschenkel-Vorderseite dehnen,1,35,0;Oberschenkel-Rückseite dehnen,1,35,0;Hüftbeuger-Dehnung,1,35,0;Piriformis-Dehnung,1,35,0;Schienbein-Dehnung,1,25,0",
+      "Ca. 6 Minuten kompaktes Cool-down nach dem Laufen, Gehen oder Nordic Walking: Waden, Oberschenkel, Hüftbeuger, Gesäß & Schienbeine."
+    ],
+    [
+      "Wochen-Kompakt: Alles in 12 Min.",
+      "0,1,3,4",
+      "Kniebeuge,2,12,0;Hüftbrücke,2,15,0;Liegestütz,2,10,0;Vorgebeugtes Rudern,2,12,3;Schulterdrücken,2,10,2;Rückenheben,2,12,0;Unterarmstütz,2,30,0;World's Greatest Stretch,1,30,0",
+      "Ca. 12–15 Minuten Minimal-Effective-Dose: deckt Beine, Po, Brust, Rücken, Schultern, Core & Mobilität in einer kompakten Einheit ab."
+    ],
+    [
+      "Kompakt · Beine & Po",
+      "0",
+      "Kniebeuge,3,12,0;Hüftbrücke,3,15,0;Ausfallschritt,2,10,0;Wadenheben,2,15,0",
+      "Ca. 10 Minuten Fokus Unterkörper & Po – ideal als Teil der Wochen-Kompakt-Routine."
+    ],
+    [
+      "Kompakt · Druck & Oberkörper",
+      "1",
+      "Liegestütz,3,10,0;Schulterdrücken,3,10,2;Dips am Stuhl,2,10,0;Brustdehnung im Türrahmen,1,30,0",
+      "Ca. 10 Minuten Fokus Brust, Schultern & Trizeps – kompakt und effektiv."
+    ],
+    [
+      "Kompakt · Zug & Rücken",
+      "3",
+      "Vorgebeugtes Rudern,3,12,3;Rückenheben,3,12,0;Vierfüßler diagonal,2,10,0;Katze-Kuh,1,30,0",
+      "Ca. 10 Minuten Fokus Rücken, Haltung & hintere Kette – starker Gegenpol zum Sitzen."
+    ],
+    [
+      "Kompakt · Core & Mobilität",
+      "4",
+      "Unterarmstütz,3,30,0;Seitstütz,2,25,0;Dead Bug,2,10,0;World's Greatest Stretch,2,30,0",
+      "Ca. 10 Minuten Fokus Rumpfstabilität, Balance & Ganzkörper-Mobilität."
+    ]
+  ],
+  "curated": [
+    [
+      "Bauch, Beine, Po",
+      "Kniebeuge,Hüftbrücke,Ausfallschritt,Unterarmstütz,Seitstütz"
+    ],
+    [
+      "Ski-Vorbereitung",
+      "Kniebeuge,Wandsitzen,Ausfallschritt,Einbeinstand,Seitstütz"
+    ],
+    [
+      "Rücken stärken",
+      "Vierfüßler diagonal,Hüftbrücke,Rückenheben,Katze-Kuh,Unterarmstütz"
+    ],
+    [
+      "Für Läufer",
+      "Step-up,Ausfallschritt,Wadenheben,Hüftbrücke,Seitstütz"
+    ],
+    [
+      "Ganzkörper Kraft",
+      "Kniebeuge,Liegestütz,Vorgebeugtes Rudern,Schulterdrücken,Unterarmstütz"
+    ]
+  ]
+}
